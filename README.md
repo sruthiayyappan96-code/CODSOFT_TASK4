@@ -38,14 +38,6 @@ Classify SMS messages as **spam** or **ham** (legitimate) using text classificat
 ## 🛠️ Tools & Libraries
 Python · pandas · NumPy · scikit-learn · matplotlib · seaborn · Jupyter Notebook
 
-## 📁 Files
-```
-CODSOFT_TASK4/
-├── Spam Sms Detection.ipynb
-├── spam.csv
-└── README.md
-```
-
 ## ▶️ How to Run
 ```bash
 pip install pandas numpy scikit-learn matplotlib seaborn jupyter
